@@ -1,11 +1,5 @@
-# Sample Snack app
+# ICE TASK 7
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+<img width="322" height="820" alt="ICE Task 7" src="https://github.com/user-attachments/assets/c7164e59-9f12-4da7-a800-18f6bebf24b1" />
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
-
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
-
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+The buttons uses dark blue colors that signifies trust and reliability for new users. The app's purpose is to see if we can motivate new users into using Loop by creating an inviting energetic atmosphere and building momentum to help people confidently explore and connect which reflects Loop's purpose. By ending with a strong and clear Sign Up call to action, the onboarding builds up the user curiosity to joining in Loop.
